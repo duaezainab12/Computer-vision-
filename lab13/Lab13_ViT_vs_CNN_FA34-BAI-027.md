@@ -1,7 +1,7 @@
 # Lab 13: Vision Transformer (ViT) vs. CNN
 **Inductive Bias, Patch Shuffling & Self-Attention Dynamics**
 
-**Name:** Dua e Zainab  |  **Reg. No:** FA34-BAI-027
+**Name:** Dua e Zainab  |  **Reg. No:** FA23-BAI-027
 
 **Personalization:** last two non-zero digits of the registration number → **d1 = 2, d2 = 7**
 → `random_seed = (d1 × 10) + d2 = 27`
